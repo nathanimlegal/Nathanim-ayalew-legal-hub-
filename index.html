@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Independent Ethiopian legal knowledge and research platform.">
+  <title>Nathanim Ayalew Legal Hub</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" aria-label="Nathanim Ayalew Legal Hub home"><img src="assets/logo.svg" alt=""><span><b>NATHANIM AYALEW</b><small>LEGAL HUB</small></span></a>
+  <button id="language" class="lang" type="button">አማርኛ</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow" data-en="INDEPENDENT LEGAL RESEARCH INITIATIVE" data-am="ነፃ የሕግ ምርምር ተነሳሽነት">INDEPENDENT LEGAL RESEARCH INITIATIVE</div>
+    <h1 data-en="Ethiopian Legal Knowledge & Research" data-am="የኢትዮጵያ የሕግ እውቀትና ምርምር">Ethiopian Legal Knowledge &amp; Research</h1>
+    <p data-en="Explore legal materials, discover sources and make Ethiopian law easier to access." data-am="የሕግ ሰነዶችን ይፈልጉ፣ ምንጮችን ያግኙ፣ የኢትዮጵያ ሕግን በቀላሉ ይድረሱ።">Explore legal materials, discover sources and make Ethiopian law easier to access.</p>
+    <div class="search"><input id="query" type="search" placeholder="Search by title, number or keyword..." aria-label="Search legal materials"><button id="searchBtn" type="button" data-en="Search" data-am="ፈልግ">Search</button></div>
+  </section>
+  <section class="notice"><b data-en="Independent platform" data-am="ነፃ መድረክ">Independent platform</b><span data-en="This is a private, independent research initiative. It is not an Ethiopian government, court or bar association website." data-am="ይህ የግልና ነፃ የምርምር መድረክ ነው። የመንግሥት፣ የፍርድ ቤት ወይም የጠበቆች ማኅበር ድረ-ገጽ አይደለም።">This is a private, independent research initiative. It is not an Ethiopian government, court or bar association website.</span></section>
+  <section class="library">
+    <div class="section-head"><div><div class="eyebrow" data-en="THE LIBRARY" data-am="የሕግ ቤተ-መጻሕፍት">THE LIBRARY</div><h2 data-en="Explore legal materials" data-am="የሕግ ሰነዶችን ያስሱ">Explore legal materials</h2></div>
+      <select id="category" aria-label="Filter category"><option value="all">All materials</option><option value="legislation">Legislation</option><option value="cassation">Cassation decisions</option><option value="research">Research guides</option></select>
+    </div>
+    <div id="results" class="results"></div>
+    <p id="empty" class="empty" hidden>No matching materials yet. Try another search.</p>
+  </section>
+  <section class="how"><h2 data-en="Our purpose" data-am="ዓላማችን">Our purpose</h2><p data-en="To make Ethiopian legal knowledge easier to find and understand by organizing public legal sources and clearly identifying where each document comes from." data-am="የሕዝብ የሕግ ምንጮችን በማደራጀትና የእያንዳንዱን ሰነድ ምንጭ በግልጽ በማሳየት የኢትዮጵያ የሕግ እውቀትን ማግኘትና መረዳት ቀላል ማድረግ ነው።">To make Ethiopian legal knowledge easier to find and understand by organizing public legal sources and clearly identifying where each document comes from.</p></section>
+</main>
+<footer><span>© <span id="year"></span> Nathanim Ayalew Legal Hub</span><span data-en="Independent initiative · Verify legal materials against authoritative sources." data-am="ነፃ ተነሳሽነት · የሕግ ሰነዶችን ከታመኑ ምንጮች ያረጋግጡ።">Independent initiative · Verify legal materials against authoritative sources.</span></footer>
+<dialog id="detail"><button class="close" id="close" aria-label="Close">×</button><div id="detailBody"></div></dialog>
+<script src="app.js"></script>
+</body></html>
